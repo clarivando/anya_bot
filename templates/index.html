@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
+	<body>
+		<div style="text-align: center;">
+			<iframe id="chat" src="" style="width: 448px;height: 620px;box-shadow: 0 20px 80px rgba(0,0,0,.6);border-radius: 5px;overflow: hidden;border: none;">
+			</iframe>
+		</div>
+	</body>
+	<script>
+		var xhr = new XMLHttpRequest();
+		xhr.open('GET', "https://webchat.botframework.com/api/tokens", true);
+		xhr.setRequestHeader('Authorization', 'BotConnector ' + '1jBUkxQPoQk.YCy1E5_UDgES1nctuDw_5xtcP7_lTZuk0X7GvjWrlXE');
+		xhr.send();
+		xhr.onreadystatechange = processRequest;
+
+		function processRequest(e) {
+		  if (xhr.readyState == 4  && xhr.status == 200) {
+			var response = JSON.parse(xhr.responseText);
+			document.getElementById("chat").src="https://webchat.botframework.com/embed/bot-luis-sistema-recomend-resource?t="+response
+		  }
+		}
+  </script>
+</html>

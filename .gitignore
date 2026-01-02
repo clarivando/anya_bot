@@ -1,0 +1,73 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# ===============================
+# Ambientes virtuais
+# ===============================
+.venv/
+venv/
+virtual_env/
+env/
+
+# ===============================
+# Cache / build
+# ===============================
+build/
+dist/
+.cache/
+pip-wheel-metadata/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+logs/
+
+# ===============================
+# Testes
+# ===============================
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# ===============================
+# VS Code
+# ===============================
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ===============================
+# Sistema operacional
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Variáveis de ambiente / segredos
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# BotFramework / Azure (opcional)
+# ===============================
+*.sqlite
+*.db
+
+# ===============================
+# Jupyter (se usar)
+# ===============================
+.ipynb_checkpoints/
